@@ -1,0 +1,46 @@
+[
+  {
+    "id": "U001",
+    "name": "Rakib",
+    "role": "Auditor",
+    "images": [
+      "/known-faces/rakib/1.jpeg",
+      "/known-faces/rakib/2.jpeg"
+    ]
+  },
+  {
+    "id": "U002",
+    "name": "Shuvo",
+    "role": "Supervisor",
+    "images": [
+      "/known-faces/shuvo/1.jpg",
+      "/known-faces/shuvo/2.jpg"
+    ]
+  },
+  {
+    "id": "U003",
+    "name": "Gazi",
+    "role": "Supervisor",
+    "images": [
+      "/known-faces/gazi/1.jpeg",
+      "/known-faces/gazi/2.jpeg"
+    ]
+  },
+  {
+    "id": "U004",
+    "name": "Rafi",
+    "role": "Supervisor",
+    "images": [
+      "/known-faces/rafi/1.jpeg",
+      "/known-faces/rafi/2.jpeg"
+    ]
+  },
+  {
+    "id": "U005",
+    "name": "Nabila",
+    "role": "Supervisor",
+    "images": [
+      "/known-faces/nabila/1.jpeg"
+    ]
+  }
+]
